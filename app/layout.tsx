@@ -1,3 +1,4 @@
+import { AgentationToolbar } from '@/components/dev/agentation-toolbar';
 import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 import type { Metadata } from 'next';
@@ -41,6 +42,7 @@ export default function RootLayout({
         <Header />
         <main className='flex flex-1 flex-col'>{children}</main>
         <Footer />
+        <AgentationToolbar />
       </body>
     </html>
   );
