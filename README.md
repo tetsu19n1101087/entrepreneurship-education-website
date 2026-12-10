@@ -17,3 +17,4 @@ Any changes you make to your deployed app will be automatically pushed to this r
 ## Docs
 
 - [Supabase マイグレーションの本番適用](docs/supabase-migrations.md)
+- [Agentation（開発用の UI 注釈ツール）](docs/agentation.md)

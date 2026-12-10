@@ -3832,6 +3832,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"agentation@npm:^3.1.2":
+  version: 3.1.2
+  resolution: "agentation@npm:3.1.2"
+  peerDependencies:
+    react: ">=18.0.0"
+    react-dom: ">=18.0.0"
+  peerDependenciesMeta:
+    react:
+      optional: true
+    react-dom:
+      optional: true
+  checksum: 10c0/8f68480d2b9d1d04fc3d9fdda5a5af6689f68ed6dc4abad3af4753bfdc0d5a6ddd8ff8a34c1081a8eb69697d58d90dfe017844bc216d67db4c4107eb8c0b72f9
+  languageName: node
+  linkType: hard
+
 "ajv@npm:^6.12.4":
   version: 6.12.6
   resolution: "ajv@npm:6.12.6"
@@ -6829,6 +6844,7 @@ __metadata:
     "@types/react-dom": "npm:^19.3.0"
     "@typescript-eslint/eslint-plugin": "npm:^8.46.0"
     "@typescript-eslint/parser": "npm:^8.46.0"
+    agentation: "npm:^3.1.2"
     babel-plugin-react-compiler: "npm:^1.0.0"
     baseline-browser-mapping: "npm:^2.9.19"
     class-variance-authority: "npm:^0.7.1"
