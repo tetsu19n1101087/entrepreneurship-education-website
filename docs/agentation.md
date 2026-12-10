@@ -19,8 +19,10 @@
 1. Claude Code に登録します（各自の環境で一度だけ）。
 
    ```sh
-   claude mcp add agentation -- npx -y agentation-mcp server
+   claude mcp add -s user agentation -- npx -y agentation-mcp server --host 127.0.0.1
    ```
+
+   `-s user` で、ほかの案件でも同じ MCP サーバーを使えるようにします。`--host 127.0.0.1` を付けないと全ネットワークインターフェースで待ち受け、同じ LAN の端末から注釈を読み書きできてしまうので、必ず付けてください。
 
 2. Claude Code を再起動します。Claude Code が MCP サーバーを起動し、ポート 4747 で待ち受けます。
 3. 接続を確認します。
